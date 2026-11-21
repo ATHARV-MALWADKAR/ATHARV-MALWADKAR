@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0f2027,100:2c5364&height=200&section=header&text=Atharv%20Malwadkar&fontSize=40&fontColor=fff&fontAlignY=40&desc=B.Tech%20CSE%20%40%20Vishwakarma%20University&descSize=17&descAlignY=60&animation=fadeIn)
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=00E676&center=true&vCenter=true&width=600&lines=whoami+%3E+full-stack+dev+%2B+appsec;status%3A+building+Projects;stack%3A+PortSwigger+%2F+HackTheBox+%2F+NCIIPC" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=00E676&center=true&vCenter=true&width=650&lines=python+backend+dev+%2B+appsec;building%3A+LLM+agents+%26+semantic+search;stack%3A+FastAPI+%2F+MySQL+%2F+NCIIPC+RVDP" alt="Typing SVG" />
 
 </div>
 
@@ -12,7 +12,7 @@
 $ cat about.md
 > CSE undergrad, Vishwakarma University, Pune
 > Prior diploma: Electronics & Telecommunication Engineering
-> Focus: full-stack development with a security specialization
+> Focus: Python backend engineering (FastAPI, MySQL), LLM agents & semantic search, and web security
 > Reported a CWE-548 vulnerability via NCIIPC's RVDP
 > Currently completing PortSwigger Web Security Academy (SQLi ✅ | XSS in progress)
 ```
@@ -41,7 +41,7 @@ $ cat about.md
 | | |
 |---|---|
 | 🏗️ Building | EduCore ERP |
-| 📚 Learning | Web Security, DSA |
+| 📚 Learning | LLM Tool Calling, Embeddings & Semantic Search |
 | 🎓 Studying | CSE @ Vishwakarma University |
 | 🔗 Connect | [LinkedIn](https://www.linkedin.com/in/atharv-malwadkar-43822028b) |
 
@@ -67,6 +67,8 @@ $ cat about.md
 ### 🚀 Featured
 
 **[EduCore ERP](https://github.com/ATHARV-MALWADKAR/EduCore_ERP)** — college ERP system covering academic workflows, authentication, and admin operations.
+
+**[OmniKavach](https://github.com/suyashmarkandiwar/OmniKavach)** — security-focused web tooling and protective utility workflows.
 
 <br>
 
