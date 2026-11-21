@@ -68,8 +68,7 @@ $ cat about.md
 
 **[EduCore ERP](https://github.com/ATHARV-MALWADKAR/EduCore_ERP)** — college ERP system covering academic workflows, authentication, and admin operations.
 
-**[OmniKavach](https://github.com/suyashmarkandiwar/OmniKavach)** — security-focused web tooling and protective utility workflows.
-
+**[OmniKavach](https://github.com/suyashmarkandiwar/OmniKavach)** — multi-agent LLM orchestration & Medical RAG platform.
 <br>
 
 ![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:2c5364,100:0f2027&height=100&section=footer)
