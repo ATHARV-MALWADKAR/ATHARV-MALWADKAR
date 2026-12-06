@@ -14,7 +14,6 @@ $ cat about.md
 > Prior diploma: Electronics & Telecommunication Engineering
 > Focus: Python backend engineering (FastAPI, MySQL), LLM agents & semantic search, and web security
 > Reported a CWE-548 vulnerability via NCIIPC's RVDP
-> Currently completing PortSwigger Web Security Academy (SQLi ✅ | XSS in progress)
 ```
 
 <br>
